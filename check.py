@@ -5,6 +5,8 @@ import time
 import urllib.error
 import urllib.request
 
+WARN_DAYS = 14  # flag certificates that expire within this many days
+
 HEADERS = {
     "HSTS": "Strict-Transport-Security",
     "CSP": "Content-Security-Policy",
@@ -12,6 +14,11 @@ HEADERS = {
     "No-Sniff": "X-Content-Type-Options",
     "Referrer": "Referrer-Policy",
 }
+
+
+def cert_status(days):
+    """Return the days left, with a warning sign if the certificate expires soon."""
+    return f"⚠️ {days}" if days <= WARN_DAYS else str(days)
 
 
 def cert_days_left(host):
@@ -35,7 +42,7 @@ def get_headers(host):
 
 def check(host):
     try:
-        days = str(cert_days_left(host))
+        days = cert_status(cert_days_left(host))
     except (OSError, ValueError) as err:
         days = f"Error: {type(err).__name__}"
     try:
