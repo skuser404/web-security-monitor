@@ -2,6 +2,6 @@
 
 | Site | Cert days left | HSTS | CSP | X-Frame | No-Sniff | Referrer | Score |
 |---|---|---|---|---|---|---|---|
-| github.com | 86 | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
-| pypi.org | 182 | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
-| registry.npmjs.org | 49 | ❌ | ❌ | ❌ | ❌ | ❌ | 0/5 |
+| github.com | 85 | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
+| pypi.org | 181 | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
+| registry.npmjs.org | 48 | ❌ | ❌ | ❌ | ❌ | ❌ | 0/5 |
